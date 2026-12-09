@@ -32,10 +32,12 @@ yarn-error.*
 
 # local env files
 .env*.local
+/frontend/.env
+/backend/.env
 
 # typescript
 *.tsbuildinfo
 
 # generated native folders
-/ios
-/android
+/frontend/ios
+/frontend/android

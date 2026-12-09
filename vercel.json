@@ -1,0 +1,14 @@
+{
+  "installCommand": "npm --prefix frontend ci",
+  "buildCommand": "npm run web:build",
+  "outputDirectory": "frontend/dist",
+  "framework": null,
+  "devCommand": "npm --prefix frontend run web",
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/:path*",
+      "destination": "/"
+    }
+  ]
+}
